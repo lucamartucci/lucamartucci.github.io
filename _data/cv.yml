@@ -14,7 +14,7 @@
     - label: PDF
       url: vfp.pdf
     - label: Code
-      url: vfp.html
+      url: bayesian_vfp.html
 
 - dates: 2022 – 2025
   institution: Bocconi University
